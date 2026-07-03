@@ -34,6 +34,7 @@ wheels/
 # Output folders
 ConvertedPDFs/
 ConvertedVault/
+MDs2Convert/
 
 # OS
 .DS_Store
